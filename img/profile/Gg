@@ -1,0 +1,39 @@
+
+/**
+ * ============================================================
+ *  Copyright NEOMC11
+ *  All Rights Reserved.
+ * ============================================================
+ */
+
+const NEOMC11 = (() => {
+  "use strict";
+
+  const VERSION = "1.0.0";
+  const AUTHOR = "NEOMC11";
+
+  // --- Utilidades ---
+  const log = (msg) => console.log(`[NEOMC11] ${msg}`);
+  const warn = (msg) => console.warn(`[NEOMC11] ${msg}`);
+  const error = (msg) => console.error(`[NEOMC11] ${msg}`);
+
+  const info = () => ({
+    name: AUTHOR,
+    version: VERSION,
+    copyright: `Copyright © ${new Date().getFullYear()} ${AUTHOR}. All Rights Reserved.`,
+  });
+
+  // --- API pública ---
+  return Object.freeze({
+    VERSION,
+    AUTHOR,
+    log,
+    warn,
+    error,
+    info,
+  });
+})();
+
+// --- Ejemplo de uso ---
+NEOMC11.log("Módulo cargado correctamente.");
+console.log(NEOMC11.info());
