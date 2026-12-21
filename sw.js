@@ -3,7 +3,7 @@
 // Estrategia: Cache First para assets, Network First para datos
 // =============================================
 
-const CACHE_NAME = 'gamestore-v3-glass';
+const CACHE_NAME = 'gamestore-v7';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -15,7 +15,7 @@ const STATIC_ASSETS = [
   '/js/app.js',
   '/js/view.js',
   '/img/NEOCRAFT.png',
-  '/img/profile/NEOMC11.png',
+  '/img/profile/gif1.gif',
 ];
 
 // Install: cachear assets estáticos

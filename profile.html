@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>NEOMC11 — Perfil</title>
-  <meta name="description" content="Perfil de NEOMC11 — Creador de contenido, GameStore. Sígueme en YouTube, TikTok e Instagram.">
+  <meta name="description" content="Perfil de NEOMC11 — Creador de contenido, GameStore. Sígueme en YouTube y TikTok.">
   <meta name="theme-color" content="#04060b">
   <link rel="icon" type="image/png" href="./img/NEOCRAFT.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +28,8 @@
       height: 12px;
       color: white;
     }
+    .profile-cover{height:auto;aspect-ratio:16/9;max-height:320px}
+    .profile-cover img{width:100%;height:100%;object-fit:cover;display:block}
   </style>
 </head>
 <body>
@@ -45,17 +47,13 @@
 
   <!-- Cover Banner -->
   <div class="profile-cover">
-    <div class="cover-particles">
-      <div class="cover-orb"></div>
-      <div class="cover-orb"></div>
-      <div class="cover-orb"></div>
-    </div>
+    <img src="./img/profile/banner.jpg" alt="">
   </div>
 
   <!-- Profile Header -->
   <div class="profile-header animate-in">
     <div class="avatar-wrap">
-      <img src="./img/profile/NEOMC11.png" alt="NEOMC11" class="avatar" onerror="this.src='./img/NEOCRAFT.png'">
+      <img src="./img/profile/gif1.gif" alt="NEOMC11" class="avatar" id="avatarGif" style="object-fit:contain;background:#12062e">
       <div class="avatar-badge">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
       </div>
@@ -98,62 +96,16 @@
   <div class="section animate-in">
     <p class="section-title">Redes sociales</p>
     <div class="social-grid">
-
       <a href="https://youtube.com/@NEOMC12?si=qHmc0eB24stW3Kcv" target="_blank" rel="noopener" class="social-link">
-        <div class="social-icon" style="background:#ff0000;">
-          <img src="./img/yt.png" alt="YouTube" onerror="this.parentElement.innerHTML='<svg width=\'20\' height=\'20\' viewBox=\'0 0 24 24\' fill=\'white\'><path d=\'M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z\'/></svg>'">
-        </div>
-        <div class="social-info">
-          <p class="social-name">YouTube</p>
-          <p class="social-handle">@NEOMC12 · Videos de Crafting and Building</p>
-        </div>
+        <div class="social-icon" style="background:#e60023"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M8 5l12 7-12 7z"/></svg></div>
+        <div class="social-info"><p class="social-name">YouTube</p><p class="social-handle">Suscríbete al canal</p></div>
         <svg class="social-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
       </a>
-
       <a href="https://www.tiktok.com/@neomc1?_t=ZS-8zkfUb8Lnjm&_r=1" target="_blank" rel="noopener" class="social-link">
-        <div class="social-icon" style="background:#010101;">
-          <img src="./img/tiktok.png" alt="TikTok" onerror="this.parentElement.innerHTML='<svg width=\'20\' height=\'20\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'white\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><path d=\'M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5\'></path></svg>'">
-        </div>
-        <div class="social-info">
-          <p class="social-name">TikTok</p>
-          <p class="social-handle">@neomc1 · Clips y tutoriales</p>
-        </div>
+        <div class="social-icon" style="background:#000"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M14 3h3c.3 2.300 1.8 3.8 4 4v3c-1.500 0-2.800-.500-4-1.300V15a6 6 0 1 1-6-6h1v3.100a3 3 0 1 0 2 2.900z"/></svg></div>
+        <div class="social-info"><p class="social-name">TikTok</p><p class="social-handle">Sígueme para ver más</p></div>
         <svg class="social-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
       </a>
-
-      <a href="https://www.instagram.com/neomc12?igsh=MXNqYmcwNHZmOGx3Yg==" target="_blank" rel="noopener" class="social-link">
-        <div class="social-icon" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);">
-          <img src="./img/inta.jpg" alt="Instagram" style="border-radius:6px;" onerror="this.parentElement.innerHTML='<svg width=\'20\' height=\'20\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'white\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><rect x=\'2\' y=\'2\' width=\'20\' height=\'20\' rx=\'5\' ry=\'5\'></rect><path d=\'M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z\'></path><line x1=\'17.5\' y1=\'6.5\' x2=\'17.51\' y2=\'6.5\'></line></svg>'">
-        </div>
-        <div class="social-info">
-          <p class="social-name">Instagram</p>
-          <p class="social-handle">@neomc12 · Fotos y stories</p>
-        </div>
-        <svg class="social-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
-      </a>
-
-      <a href="https://t.me/+573046128902" target="_blank" rel="noopener" class="social-link">
-        <div class="social-icon" style="background:#2aabee;">
-          <img src="./img/telegram.png" alt="Telegram" onerror="this.parentElement.innerHTML='<svg width=\'18\' height=\'18\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'white\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><line x1=\'22\' y1=\'2\' x2=\'11\' y2=\'13\'></line><polygon points=\'22 2 15 22 11 13 2 9 22 2\'></polygon></svg>'">
-        </div>
-        <div class="social-info">
-          <p class="social-name">Telegram</p>
-          <p class="social-handle">Contacto directo · Enviar contenido</p>
-        </div>
-        <svg class="social-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
-      </a>
-
-      <a href="https://wa.me/573046128902" target="_blank" rel="noopener" class="social-link">
-        <div class="social-icon" style="background:#25d366;">
-          <img src="./img/whatsapp.png" alt="WhatsApp" onerror="this.parentElement.innerHTML='<svg width=\'20\' height=\'20\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'white\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><path d=\'M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\'></path></svg>'">
-        </div>
-        <div class="social-info">
-          <p class="social-name">WhatsApp</p>
-          <p class="social-handle">Mensajes directos</p>
-        </div>
-        <svg class="social-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
-      </a>
-
     </div>
   </div>
 
@@ -187,6 +139,13 @@
         <span class="site-card-name">LibPatch</span>
         <span class="site-card-desc">Optimizar .so y PNG</span>
       </a>
+      <a href="./public/app/index.html" class="site-card">
+        <span class="site-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9 4 9-4v6l-9 4-9-4zM12 16v6"/><path d="M6.500 3v6M15.500 3v6"/><rect x="10" y="3" width="3" height="6" rx="1.500"/><rect x="18" y="3" width="3" height="6" rx="1.500"/></svg>
+        </span>
+        <span class="site-card-name">BRATOLL</span>
+        <span class="site-card-desc">Archivos binarios</span>
+      </a>
 
       <a href="mc_generator/index.html" class="site-card">
         <span class="site-card-icon">
@@ -212,12 +171,13 @@
         <span class="site-card-desc">GitHub Downloader</span>
       </a>
 
-      <a href="https://t.me/+573046128902" target="_blank" rel="noopener" class="site-card">
-        <span class="site-card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
-        </span>
+      
+      
+
+    <a href="mailto:NEOFACEMC@GMAIL.COM?subject=Env%C3%ADo%20de%20APK" class="site-card">
+        <span class="site-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
         <span class="site-card-name">Subir APK</span>
-        <span class="site-card-desc">Envía tu contenido</span>
+        <span class="site-card-desc">Envíalo por correo</span>
       </a>
 
     </div>
@@ -267,12 +227,11 @@
         <span class="about-row-label">Activo desde</span>
         <span class="about-row-value">2020</span>
       </div>
-      <div class="about-row">
-        <span class="about-row-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-        </span>
+      
+    <div class="about-row">
+        <span class="about-row-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
         <span class="about-row-label">Contacto</span>
-        <span class="about-row-value" style="color:var(--accent2);">Telegram / WhatsApp</span>
+        <a class="about-row-value" href="mailto:NEOFACEMC@GMAIL.COM" style="color:var(--accent2);overflow-wrap:anywhere">NEOFACEMC@GMAIL.COM</a>
       </div>
     </div>
   </div>
@@ -345,6 +304,7 @@
 
     document.addEventListener('DOMContentLoaded', renderRecentContent);
   </script>
+<script src="./js/rotacion.js"></script>
 </body>
 </html>
 
