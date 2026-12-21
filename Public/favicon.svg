@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<rect width="256" height="256" fill="#2a2a2a"/>
+<g transform="translate(128, 128)">
+<polygon points="0,-64 64,-32 64,32 0,64 -64,32 -64,-32" fill="#4CAF50"/>
+<polygon points="0,-64 64,-32 64,32 0,0" fill="#66BB6A"/>
+<polygon points="0,-64 -64,-32 -64,32 0,0" fill="#388E3C"/>
+<polygon points="-64,32 0,64 0,0" fill="#2E7D32"/>
+<polygon points="64,32 0,64 0,0" fill="#43A047"/>
+<rect x="-56" y="-24" width="16" height="16" fill="#66BB6A"/>
+<rect x="-56" y="8" width="16" height="16" fill="#66BB6A"/>
+<rect x="-24" y="-24" width="16" height="16" fill="#66BB6A"/>
+<rect x="-24" y="8" width="16" height="16" fill="#66BB6A"/>
+<rect x="8" y="-24" width="16" height="16" fill="#81C784"/>
+<rect x="8" y="0" width="16" height="16" fill="#81C784"/>
+<rect x="40" y="-24" width="16" height="16" fill="#81C784"/>
+<rect x="40" y="0" width="16" height="16" fill="#81C784"/>
+<rect x="-48" y="32" width="12" height="12" fill="#1B5E20"/>
+<rect x="-24" y="32" width="12" height="12" fill="#1B5E20"/>
+<rect x="-48" y="48" width="12" height="12" fill="#1B5E20"/>
+<rect x="-24" y="48" width="12" height="12" fill="#1B5E20"/>
+</g>
+</svg>
