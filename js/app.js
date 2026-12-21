@@ -207,7 +207,7 @@ function renderVideos() {
             </div>
           </div>
           <div class="video-info">
-            <img src="./img/profile/NEOMC11.png" alt="NEOMC11" class="video-channel-icon" onerror="this.src='./img/NEOCRAFT.png'">
+            <img src="./img/profile/gif1.gif" alt="NEOMC11" class="video-channel-icon" onerror="this.src='./img/NEOCRAFT.png'">
             <div class="video-text">
               <h3 class="video-title">${v.title}</h3>
               <p class="video-meta">NEOMC11 · GameStore</p>

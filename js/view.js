@@ -169,12 +169,12 @@ function renderAddon(addon) {
     <div class="detail-section animate-in" style="animation-delay:0.18s;">
       <h2 class="detail-section-title">Creador</h2>
       <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--card);border-radius:var(--radius-sm);border:1px solid var(--border);margin-bottom:12px;">
-        <img src="./img/profile/NEOMC11.png" alt="NEOMC11" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);" onerror="this.src='./img/NEOCRAFT.png'">
+        <img src="./img/profile/gif1.gif" alt="NEOMC11" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);" onerror="this.src='./img/NEOCRAFT.png'">
         <div>
           <p style="font-weight:700;font-size:15px;">NEOMC11</p>
           <p style="font-size:12px;color:var(--text3);">Creador de contenido · GameStore</p>
         </div>
-        <a href="profile.html" style="margin-left:auto;background:var(--accent);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:50px;text-decoration:none;">Ver perfil</a>
+        <a href="profile.html" style="margin-left:auto;flex:none;white-space:nowrap;display:flex;align-items:center;gap:4px;border:1px solid var(--border);color:var(--accent);font-size:13px;font-weight:600;padding:8px 12px;border-radius:10px;text-decoration:none;">Ver perfil <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
         <a href="https://youtube.com/@jlmc2?si=qHmc0eB24stW3Kcv" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--border);color:var(--text);text-decoration:none;padding:8px 12px;border-radius:50px;font-size:13px;font-weight:500;transition:all 0.2s;">
@@ -182,9 +182,6 @@ function renderAddon(addon) {
         </a>
         <a href="https://www.tiktok.com/@neomc1?_t=ZS-8zkfUb8Lnjm&_r=1" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--border);color:var(--text);text-decoration:none;padding:8px 12px;border-radius:50px;font-size:13px;font-weight:500;transition:all 0.2s;">
           <img src="./img/tiktok.png" width="16" alt="TT" onerror="this.style.display='none'"> TikTok
-        </a>
-        <a href="https://www.instagram.com/neomc12?igsh=MXNqYmcwNHZmOGx3Yg==" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--border);color:var(--text);text-decoration:none;padding:8px 12px;border-radius:50px;font-size:13px;font-weight:500;transition:all 0.2s;">
-          <img src="./img/inta.jpg" width="16" alt="IG" onerror="this.style.display='none'" style="border-radius:4px;"> Instagram
         </a>
       </div>
     </div>

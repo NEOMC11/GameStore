@@ -1080,7 +1080,7 @@ function renderStars(rating, interactive = false, size = 'medium') {
 }
 
 function getUserProfilePicture() {
-    return "./img/profile/NEOMC11.png";
+    return "./img/profile/gif1.gif";
 }
 
 function processTextWithStickers(text) {
